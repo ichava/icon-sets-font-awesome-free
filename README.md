@@ -1,9 +1,10 @@
 # ichava/icon-sets-font-awesome-free
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-font-awesome-free)](https://packagist.org/packages/ichava/icon-sets-font-awesome-free)
 [![Tests](https://github.com/ichava/icon-sets-font-awesome-free/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-font-awesome-free/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-font-awesome-free/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-font-awesome-free/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+No registry badge: `ichava/icon-sets-font-awesome-free` is not on Packagist, and installs come from the GitHub tags.
 
 > Font Awesome Free for the Ichava Laravel icon ecosystem: 2,883 SVGs across `solid` (2,001), `regular` (273), `brands` (609), vendored from `FortAwesome/Font-Awesome` 7.3.1.
 

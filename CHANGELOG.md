@@ -4,6 +4,10 @@ All notable changes to `ichava/icon-sets-font-awesome-free` follow [Keep a Chang
 
 ## [Unreleased]
 
+### Changed
+
+- The README no longer shows a Packagist version badge. Packagist has no `ichava/icon-sets-font-awesome-free`, so the badge rendered as "invalid" and claimed an install path that does not exist; a line under the badges says installs come from the GitHub tags.
+
 ## [0.1.0] - 2026-11-13
 
 First release of `ichava/icon-sets-font-awesome-free`.
